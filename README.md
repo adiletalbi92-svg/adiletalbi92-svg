@@ -68,6 +68,25 @@
 ### 5. Conception numérique & microélectronique
 - **FPGA / VHDL** : Conception et simulation d'un compteur binaire synchrone sur cible `EP3C25F324C6` (**Intel Quartus**).
 - **CMOS** : Conception, layout et simulation de portes logiques (`NAND`, `NOR`, `AND`, `OR`) et d'un multiplexeur `MUX 2:1` sous **Microwind**.
+### 6. Gestion Énergétique de Véhicules Hybrides / Électriques *(Automobile & IA)*
+- Optimisation des flux d'énergie entre sources embarquées par **Apprentissage par Renforcement (RL)** et stratégie **ECMS** (*Equivalent Consumption Minimization Strategy*).
+- Modélisation et évaluation des performances énergétiques sur cycles de conduite.
+
+### 7. Convertisseur DC-DC Boost PV *(Électronique de puissance)*
+- Conception et réalisation d'un **hacheur élévateur (Boost)** alimenté par panneau photovoltaïque.
+- Commande via **Arduino**, étage de puissance à **MOSFET** avec isolation par **optocoupleur**, et simulation préalable sous **Proteus**.
+  
+### 8. Compteur Binaire Synchrone *(VHDL / FPGA)*
+- Conception matérielle en langage **VHDL** et implémentation sur circuit **FPGA** (`EP3C25F324C6`) sous **Intel Quartus**.
+- Description RTL, synthèse et simulation temporelle.
+
+### 9. Multiplexeur 2 vers 1 — MUX 2:1 *(Microwind)*
+- Réalisation et simulation d'un multiplexeur 2 vers 1 à base de portes logiques sous **Microwind**.
+- Conception du schéma logique, dessin des masques et vérification des chronogrammes électriques.
+
+### 10. Simulation des portes logiques CMOS *(Microwind)*
+- Conception et simulation électrique des portes logiques de base (`NAND`, `NOR`, `AND`, `OR`) en technologie **CMOS** sous **Microwind**.
+- Dimensionnement des transistors **PMOS / NMOS**, analyse des temps de propagation et des niveaux logiques.
 
 ---
 
