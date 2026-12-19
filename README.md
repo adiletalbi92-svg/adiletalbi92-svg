@@ -80,8 +80,8 @@
 - Conception matérielle en langage **VHDL** et implémentation sur circuit **FPGA** (`EP3C25F324C6`) sous **Intel Quartus**.
 - Description RTL, synthèse et simulation temporelle.
 
-### 9. Multiplexeur 2 vers 1 — MUX 2:1 *(Microwind)*
-- Réalisation et simulation d'un multiplexeur 2 vers 1 à base de portes logiques sous **Microwind**.
+### 9. Multiplexeur 4 vers 1 — MUX 4:1 *(Microwind)*
+- Réalisation et simulation d'un multiplexeur 4 vers 1 à base de portes logiques sous **Microwind**.
 - Conception du schéma logique, dessin des masques et vérification des chronogrammes électriques.
 
 ### 10. Simulation des portes logiques CMOS *(Microwind)*
